@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/CLURIS/SPEED-HUB-X/refs/heads/main/GROWAGARDEN-SPEED-HUB-X"))()
